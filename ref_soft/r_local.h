@@ -1,4 +1,5 @@
-  
+// r_local.h -- modified by Sebastian Kaufel 2026 
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -741,7 +742,7 @@ void R_NewMap (void);
 void R_Register (void);
 void R_UnRegister (void);
 void Draw_InitLocal (void);
-qboolean R_Init( void *hInstance, void *wndProc );
+int R_Init( void *hInstance, void *wndProc );
 void R_Shutdown (void);
 void R_InitCaches (void);
 void D_FlushCaches (void);

@@ -1,4 +1,4 @@
-// r_main.c
+// r_main.c -- modified by Sebastian Kaufel 2026
 
 #include "r_local.h"
 
@@ -278,7 +278,7 @@ void R_UnRegister (void)
 R_Init
 ===============
 */
-qboolean R_Init( void *hInstance, void *wndProc )
+int R_Init( void *hInstance, void *wndProc )
 {
 	R_InitImages ();
 	Mod_Init ();
@@ -315,7 +315,7 @@ qboolean R_Init( void *hInstance, void *wndProc )
 
 	ri.Con_Printf (PRINT_ALL, "ref_soft version: "REF_VERSION"\n");
 
-	return true;
+	return 1;
 }
 
 /*

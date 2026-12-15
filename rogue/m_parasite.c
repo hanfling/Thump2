@@ -1,3 +1,5 @@
+// m_parasite.c -- modified by Sebastian Kaufel 2026
+
 /*
 ==============================================================================
 
@@ -513,6 +515,8 @@ qboolean parasite_blocked (edict_t *self, float dist)
 
 	if(blocked_checkplat (self, dist))
 		return true;
+
+	return false;
 }
 //ROGUE
 //================

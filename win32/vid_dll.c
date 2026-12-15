@@ -1,4 +1,4 @@
-// vid_dll.c -- Modified by Sebastian Kaufel 2026
+// vid_dll.c -- modified by Sebastian Kaufel 2026
 //
 // Main windowed and fullscreen graphics interface module. This module
 // is used for both the software and OpenGL rendering versions of the

@@ -1,3 +1,5 @@
+// menu.c -- modified by Sebastian Kaufel 2026
+
 #include <ctype.h>
 #ifdef _WIN32
 #include <io.h>
@@ -3551,6 +3553,8 @@ static qboolean PlayerConfig_ScanDirectories( void )
 	}
 	if ( dirnames )
 		FreeFileList( dirnames, ndirs );
+
+	return s_numplayermodels>0;
 }
 
 static int pmicmpfnc( const void *_a, const void *_b )

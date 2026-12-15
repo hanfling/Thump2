@@ -1,4 +1,4 @@
-// vid_menu.c -- Modified by Sebastian Kaufel 2026
+// vid_menu.c -- modified by Sebastian Kaufel 2026
 
 #include "../client/client.h"
 #include "../client/qmenu.h"

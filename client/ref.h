@@ -1,3 +1,5 @@
+// ref.h -- modified by Sebastian Kaufel 2026
+
 #ifndef __REF_H
 #define __REF_H
 
@@ -117,7 +119,7 @@ typedef struct
 	int		api_version;
 
 	// called when the library is loaded
-	qboolean	(*Init) ( void *hinstance, void *wndproc );
+	int	(*Init) ( void *hinstance, void *wndproc );
 
 	// called before the library is unloaded
 	void	(*Shutdown) (void);

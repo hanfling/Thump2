@@ -1,3 +1,4 @@
+// g_newai.c -- modified by Sebastian Kaufel 2026 
 
 #include "g_local.h"
 
@@ -1992,7 +1993,6 @@ qboolean monster_jump_finished (edict_t *self)
 //		}
 		return true;
 	}
+
+	return false;
 }
-
-
-
