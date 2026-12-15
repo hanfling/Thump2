@@ -4,7 +4,7 @@
 #include "../game/q_shared.h"
 
 
-#define	VERSION		3.19
+#define	VERSION		3.21
 
 #define	BASEDIRNAME	"baseq2"
 

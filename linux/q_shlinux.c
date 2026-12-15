@@ -1,8 +1,8 @@
 #include <sys/types.h>
+#include <sys/stat.h>
 #include <errno.h>
 #include <stdio.h>
 #include <dirent.h>
-#include <sys/stat.h>
 #include <unistd.h>
 #include <sys/mman.h>
 #include <sys/time.h>
@@ -126,7 +126,8 @@ static qboolean CompareAttributes(char *path, char *name,
 	if (strcmp(name, ".") == 0 || strcmp(name, "..") == 0)
 		return false;
 
-	sprintf(fn, "%s/%s", path, name);
+	return true;
+
 	if (stat(fn, &st) == -1)
 		return false; // shouldn't happen
 

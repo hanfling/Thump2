@@ -1,5 +1,5 @@
 
-#define CTF_VERSION			1.09b
+#define CTF_VERSION			1.52
 #define CTF_VSTRING2(x) #x
 #define CTF_VSTRING(x) CTF_VSTRING2(x)
 #define CTF_STRING_VERSION  CTF_VSTRING(CTF_VERSION)
@@ -16,8 +16,11 @@
 #define STAT_CTF_TECH				26
 #define STAT_CTF_ID_VIEW			27
 #define STAT_CTF_MATCH				28
+#define STAT_CTF_ID_VIEW_COLOR		29
+#define STAT_CTF_TEAMINFO			30
 
-#define CONFIG_CTF_MATCH (CS_MAXCLIENTS-1)
+#define CONFIG_CTF_MATCH (CS_AIRACCEL-1)
+#define CONFIG_CTF_TEAMINFO	(CS_AIRACCEL-2)
 
 typedef enum {
 	CTF_NOTEAM,
@@ -86,6 +89,7 @@ extern cvar_t *ctf;
 
 void CTFInit(void);
 void CTFSpawn(void);
+void CTFPrecache(void);
 
 void SP_info_player_team1(edict_t *self);
 void SP_info_player_team2(edict_t *self);
@@ -164,3 +168,6 @@ void CTFObserver(edict_t *ent);
 
 void SP_trigger_teleport (edict_t *ent);
 void SP_info_teleport_destination (edict_t *ent);
+
+void CTFSetPowerUpEffect(edict_t *ent, int def);
+
