@@ -1,3 +1,5 @@
+// vid_menu.c -- Modified by Sebastian Kaufel 2026
+
 #include "../client/client.h"
 #include "../client/qmenu.h"
 
@@ -202,6 +204,12 @@ void VID_MenuInit( void )
 		"[1280 960 ]",
 		"[1600 1200]",
 		"[2048 1536]",
+#if 1 // Additional hardcoded resolutions as a stopgap. --han
+		"[1600 900]",
+		"[1920 1080]",
+		"[1920 1200]",
+		"[3840 2160]",
+#endif
 		0
 	};
 	static const char *refs[] =

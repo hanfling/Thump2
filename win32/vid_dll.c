@@ -1,3 +1,5 @@
+// vid_dll.c -- Modified by Sebastian Kaufel 2026
+//
 // Main windowed and fullscreen graphics interface module. This module
 // is used for both the software and OpenGL rendering versions of the
 // Quake refresh engine.
@@ -474,7 +476,13 @@ vidmode_t vid_modes[] =
 	{ "Mode 7: 1152x864",  1152, 864,  7 },
 	{ "Mode 8: 1280x960",  1280, 960, 8 },
 	{ "Mode 9: 1600x1200", 1600, 1200, 9 },
-	{ "Mode 10: 2048x1536", 2048, 1536, 10 }
+	{ "Mode 10: 2048x1536", 2048, 1536, 10 },
+#if 1 // Additional hardcoded resolutions as a stopgap. --han
+	{ "Mode 11: 1600x900", 1600, 900, 11 },
+	{ "Mode 12: 1920x1080", 1920, 1080, 12 },
+	{ "Mode 13: 1920x1200", 1920, 1200, 13 },
+	{ "Mode 14: 3840x2160", 3840, 2160, 14 }
+#endif
 };
 
 qboolean VID_GetModeInfo( int *width, int *height, int mode )
